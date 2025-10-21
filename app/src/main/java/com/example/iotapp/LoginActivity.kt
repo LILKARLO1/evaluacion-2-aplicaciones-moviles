@@ -19,7 +19,7 @@ class LoginActivity : AppCompatActivity() {
         val btnGoRegister = findViewById<Button>(R.id.btnGoRegister)
         val btnGoRecover = findViewById<Button>(R.id.btnGoRecover)
 
-        // AlertDialog de inicio de sesión (simulado)
+
         btnLogin.setOnClickListener {
             val user = etUser.text.toString().trim()
             val pass = etPassword.text.toString().trim()
@@ -36,12 +36,12 @@ class LoginActivity : AppCompatActivity() {
                 .show()
         }
 
-        // Navegar a Registrar cuenta
+
         btnGoRegister.setOnClickListener {
             startActivity(Intent(this, RegisterActivity::class.java))
         }
 
-        // Navegar a Recuperar clave
+
         btnGoRecover.setOnClickListener {
             startActivity(Intent(this, RecoverPasswordActivity::class.java))
         }
